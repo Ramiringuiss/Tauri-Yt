@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capability for the main YouTube Music window","remote":{"urls":["https://music.youtube.com"]},"local":true,"windows":["main"],"permissions":["core:default","allow-update-presence","allow-clear-presence"]}}
